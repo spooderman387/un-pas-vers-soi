@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#014B43"/>
+  <g transform="translate(32 33) scale(1.14) translate(-32 -33)">
+  <!-- Pétales du fond -->
+  <path d="M32 46C21 45 11 38 8 27c9 0 19 6 24 19z" fill="#FFD6D1"/>
+  <path d="M32 46c11-1 21-8 24-19-9 0-19 6-24 19z" fill="#FFD6D1"/>
+  <!-- Pétales du milieu -->
+  <path d="M32 47c-9-4-14-14-12-26 7 4 12 14 12 26z" fill="#FCDCE7"/>
+  <path d="M32 47c9-4 14-14 12-26-7 4-12 14-12 26z" fill="#FCDCE7"/>
+  <!-- Pétale du centre -->
+  <path d="M32 48c-6-7-7-20 0-33 7 13 6 26 0 33z" fill="#F9ECE5"/>
+  </g>
+  <!-- L'eau -->
+  <path d="M14 52h36" stroke="#099078" stroke-width="3" stroke-linecap="round"/>
+</svg>

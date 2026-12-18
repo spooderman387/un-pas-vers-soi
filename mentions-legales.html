@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mentions légales, Un pas vers soi</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#014B43">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preload" href="fonts/shippori.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="barre posee">
+  <a class="nom" href="index.html">Un pas vers soi</a>
+  <a class="bouton revenir" href="index.html">Retour au site</a>
+</header>
+
+<div class="legal-tete">
+  <div class="dedans">
+    <h1>Mentions légales</h1>
+    <p>Qui se cache derrière ce site, comment il fonctionne et ce que deviennent vos informations.</p>
+    <p class="maj">Dernière mise à jour : décembre 2026</p>
+  </div>
+</div>
+
+<main class="legal">
+
+  <section>
+    <h2>Qui édite ce site ?</h2>
+    <div>
+      <p>Ce site est édité par <strong>Mathilde Sarro</strong>, entrepreneuse individuelle, sous le nom <strong>Un pas vers soi</strong>.</p>
+      <dl class="fiche">
+        <div><dt>Nom</dt><dd>Mathilde Sarro, Un pas vers soi</dd></div>
+        <div><dt>Statut</dt><dd>Entrepreneuse individuelle</dd></div>
+        <div><dt>SIRET</dt><dd>913 117 313 00019</dd></div>
+        <div><dt>Contact</dt><dd><a href="#ecrire">Par le formulaire ci-dessous</a></dd></div>
+        <div><dt>Directrice de la publication</dt><dd>Mathilde Sarro</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Me contacter</h2>
+    <div>
+      <p>Une question sur ce site, sur vos informations ou sur mes soins ? Laissez-moi un message, je vous réponds par e-mail.</p>
+      <form class="formulaire" id="ecrire" action="https://formspree.io/f/xaejdjqg" method="post">
+        <input type="hidden" name="_subject" value="Message envoyé depuis les mentions légales">
+        <p class="champ demi">
+          <label for="nom">Votre prénom et votre nom</label>
+          <input id="nom" name="nom" type="text" autocomplete="name" maxlength="100" required>
+        </p>
+        <p class="champ demi">
+          <label for="email">Votre e-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="150" required>
+        </p>
+        <p class="champ">
+          <label for="message">Votre message</label>
+          <textarea id="message" name="message" rows="4" maxlength="3000" required></textarea>
+        </p>
+        <!-- Piège à robots, invisible pour les visiteurs -->
+        <p class="piege" aria-hidden="true"><label>Ne pas remplir <input name="_gotcha" type="text" tabindex="-1" autocomplete="off"></label></p>
+        <button class="bouton fonce" type="submit">Envoyer mon message</button>
+        <p class="retour" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <section>
+    <h2>Qui héberge ce site ?</h2>
+    <div>
+      <p>Ce site est hébergé par <strong>GitHub, Inc.</strong> (service GitHub Pages), 88 Colin P Kelly Jr Street, San Francisco, CA 94107, États-Unis.</p>
+      <p>Site : <a href="https://github.com">github.com</a></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Vos données personnelles</h2>
+    <div>
+      <p>Quand vous m’écrivez avec le formulaire de contact, vous me donnez votre nom, votre e-mail, votre message et parfois votre ville et votre téléphone. Je m’en sers uniquement pour vous répondre et, si vous venez en séance, pour organiser le rendez-vous et calculer les frais de déplacement. Je ne les vends pas et je ne les donne à personne.</p>
+      <p>Le formulaire passe par le service <strong>Formspree</strong> (Formspree, Inc., États-Unis), qui me transmet votre message par e-mail et en garde une copie.</p>
+      <p>Je garde vos messages le temps de nos échanges, puis au plus trois ans après notre dernier contact.</p>
+      <p>Vous pouvez à tout moment me demander de voir, de corriger ou d’effacer vos informations, en m’écrivant avec le <a href="#ecrire">formulaire de contact</a>. Si vous pensez que vos droits ne sont pas respectés, vous pouvez vous adresser à la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cookies</h2>
+    <div>
+      <p>Ce site n’utilise pas de cookies et ne suit pas vos visites.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Photos et textes</h2>
+    <div>
+      <p>Les textes et les photos de Mathilde Sarro lui appartiennent : merci de ne pas les reprendre sans son accord. Les photos de fleurs de lotus sont libres de droits (domaine public, CC0).</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Santé</h2>
+    <div>
+      <p>Le Reiki et les massages proposés ici sont des pratiques de bien-être. Ils ne remplacent ni un avis ni un traitement médical.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="dedans">
+    <div>
+      <p class="nom">Un pas vers soi</p>
+      <ul>
+        <li><a href="index.html">Retour au site</a></li>
+        <li><a href="#ecrire">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
